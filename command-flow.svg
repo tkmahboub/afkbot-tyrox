@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 240" role="img" aria-labelledby="title">
+  <title id="title">AFKBOT TYROX command flow</title>
+  <rect width="820" height="240" rx="24" fill="#10192b"/>
+  <g font-family="system-ui,sans-serif" fill="#edf5ff">
+    <text x="42" y="58" font-size="27" font-weight="700">AFKBOT TYROX</text>
+    <g fill="#1b2b44" stroke="#466482">
+      <rect x="42" y="92" width="208" height="98" rx="12"/>
+      <rect x="306" y="92" width="208" height="98" rx="12"/>
+      <rect x="570" y="92" width="208" height="98" rx="12"/>
+    </g>
+    <path d="M258 140h39m-8-7 8 7-8 7m233-7h39m-8-7 8 7-8 7" stroke="#60ddd0" stroke-width="3" fill="none"/>
+    <g text-anchor="middle" font-size="18" font-weight="700">
+      <text x="146" y="132">Discord</text>
+      <text x="410" y="132">Node.js bot</text>
+      <text x="674" y="132">Minecraft Java</text>
+    </g>
+    <g text-anchor="middle" font-size="13" fill="#bdd2e8">
+      <text x="146" y="158">Operator slash commands</text>
+      <text x="410" y="158">Authorization and routing</text>
+      <text x="674" y="158">Configured server</text>
+    </g>
+  </g>
+</svg>
